@@ -15,11 +15,11 @@
 (require 'flycheck-config)
 
 ;; Configs
-(require 'ac-config)
 (require 'ace-jump-config)
 (require 'anzu-config)
 (require 'clojure-config)
 (require 'coffeescript-config)
+(require 'completion-config)
 (require 'dash-at-point-config)
 (require 'dired-config)
 (require 'dockerfile-config)
