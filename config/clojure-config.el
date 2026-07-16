@@ -2,10 +2,11 @@
   :commands paredit-mode
   :diminish paredit-mode)
 
-(use-package cider)
+(use-package cider
+  :defer t)
 
 (use-package clojure-mode
-  :commands clojure-mode
+  :mode "\\.clj[cs]?\\'"
   :diminish clojure-mode
   :config
   (add-hook

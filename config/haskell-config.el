@@ -1,5 +1,5 @@
 (use-package haskell-mode
-  :commands haskell-mode
+  :mode "\\.l?hs\\'"
   :config
   (add-hook 'haskell-mode-hook 'fira-code-mode))
 

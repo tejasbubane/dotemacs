@@ -21,9 +21,12 @@
   ;; These package are used only with ruby-mode, load them along with ruby-mode
   :init
   (use-package ruby-hash-syntax
+    :defer t
     :bind (("C-c h" . ruby-hash-syntax-toggle)))
-  (use-package projectile-rails)
-  (use-package chruby)
+  (use-package projectile-rails
+    :defer t)
+  (use-package chruby
+    :commands chruby-use-corresponding)
 
   ;; Evaluate this after ruby-mode is loaded
   :config
@@ -33,6 +36,7 @@
   (add-hook 'ruby-mode-hook 'my-ruby-mode-hook))
 
 (use-package ruby-ts-mode
+  :ensure nil
   :config
   (add-to-list 'ac-modes 'ruby-ts-mode)
   (exec-path-from-shell-copy-env "GEM_PATH")

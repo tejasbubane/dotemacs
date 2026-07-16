@@ -1,5 +1,5 @@
 (use-package restclient
-  :defer t
+  :mode "\\.http\\'"
 
   :config
   (setq tab-width 2)

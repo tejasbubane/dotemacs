@@ -1,6 +1,6 @@
 (use-package git-gutter-fringe
   :diminish git-gutter-mode
-  :config
-  (global-git-gutter-mode))
+  :hook ((prog-mode . git-gutter-mode)
+         (text-mode . git-gutter-mode)))
 
 (provide 'git-gutter-config)

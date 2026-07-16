@@ -3,8 +3,10 @@
 
   :init
   (use-package prettier-js
-    :diminish "prettier")
-  (use-package add-node-modules-path)
+    :diminish "prettier"
+    :commands prettier-js-mode)
+  (use-package add-node-modules-path
+    :commands add-node-modules-path)
 
   :config
   (defun my-js2-mode-hook()

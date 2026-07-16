@@ -1,4 +1,5 @@
 (use-package json-mode
+  :mode "\\.json\\'"
   :config
   (defun my-json-mode-hook()
     (make-local-variable 'js-indent-level)

@@ -1,6 +1,8 @@
 (use-package elixir-mode
+  :mode "\\.exs?\\'"
   :init
-  (use-package exunit)
+  (use-package exunit
+    :defer t)
 
   :config
   (defun my-elixir-mode-hook()

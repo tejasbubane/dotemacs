@@ -1,5 +1,5 @@
 (use-package markdown-mode
-  :defer 2
+  :mode "\\.md\\'"
   :config
   (custom-set-variables
    '(markdown-command "rdiscount")))
