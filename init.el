@@ -44,7 +44,6 @@
 (require 'perspective-config)
 (require 'projectile-config)
 (require 'prolog-mode-config)
-(require 'reason-config)
 (require 'recentf-config)
 (require 'restclient-config)
 (require 'rg-config)
