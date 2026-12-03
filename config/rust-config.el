@@ -1,7 +1,7 @@
 (use-package rustic
-  :mode "\\.rs\\'"
+  :mode ("\\.rs\\'" . rustic-mode)
   :config
-  (push 'rustic-clippy flycheck-checkers) ;; see clippy errors in flycheck
-)
+  (with-eval-after-load 'flycheck
+    (add-to-list 'flycheck-checkers 'rustic-clippy)))
 
 (provide 'rust-config)

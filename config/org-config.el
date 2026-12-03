@@ -1,6 +1,6 @@
 (use-package org
   :ensure nil
-  :mode "\\.org\\'")
+  :mode ("\\.org\\'" . org-mode))
 
 ;; Use org-bullets for pretty bullets in org buffers
 (use-package org-bullets
