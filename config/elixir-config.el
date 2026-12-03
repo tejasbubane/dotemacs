@@ -5,9 +5,8 @@
     :defer t)
 
   :config
-  (defun my-elixir-mode-hook()
-    (add-hook 'before-save-hook 'elixir-format nil t)
-    (fira-code-mode))
+  (defun my-elixir-mode-hook ()
+    (add-hook 'before-save-hook 'elixir-format nil t))
   (add-hook 'elixir-mode-hook 'my-elixir-mode-hook))
 
 (provide 'elixir-config)
