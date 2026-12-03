@@ -1,3 +1,5 @@
+;;; common-setup.el  -*- lexical-binding: nil; -*-
+
 ;; Some random configuration
 
 (setq user-full-name "Tejas Bubane"

@@ -1,3 +1,5 @@
+;;; vue-config.el  -*- lexical-binding: nil; -*-
+
 (use-package vue-mode
   :mode "\\.vue\\'"
   :config

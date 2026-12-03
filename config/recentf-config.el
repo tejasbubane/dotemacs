@@ -1,3 +1,5 @@
+;;; recentf-config.el  -*- lexical-binding: nil; -*-
+
 ;; recentf-mode is built-in
 (require 'recentf)
 (recentf-mode 1)

@@ -1,3 +1,5 @@
+;;; projectile-config.el  -*- lexical-binding: nil; -*-
+
 (use-package projectile
   :init
   (use-package projectile-rails

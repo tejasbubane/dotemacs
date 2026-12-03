@@ -1,3 +1,5 @@
+;;; dired-config.el  -*- lexical-binding: nil; -*-
+
 ;; Cannot use use-package with pre-installed packages
 (require 'dired)
 

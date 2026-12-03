@@ -1,3 +1,5 @@
+;;; web-config.el  -*- lexical-binding: nil; -*-
+
 (use-package web-mode
   :mode ("\\.html?\\'" "\\.erb\\'" "\\.mustache\\'" "\\.css\\'" "\\.scss\\'")
 

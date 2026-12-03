@@ -1,3 +1,5 @@
+;;; window-setup.el  -*- lexical-binding: nil; -*-
+
 ;; Disable all unnecessary modes and enable all the cool stuff
 
 (setq inhibit-startup-screen t) ; don't show the startup screen

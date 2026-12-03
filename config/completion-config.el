@@ -1,3 +1,5 @@
+;;; completion-config.el  -*- lexical-binding: nil; -*-
+
 ;; All config related to autocomplete
 
 (use-package corfu

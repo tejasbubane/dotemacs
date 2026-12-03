@@ -1,3 +1,5 @@
+;;; sql-config.el  -*- lexical-binding: nil; -*-
+
 ; Mode to upcase SQL keyword and functions
 (use-package sqlup-mode
   :config

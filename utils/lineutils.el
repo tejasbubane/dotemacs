@@ -1,3 +1,5 @@
+;;; lineutils.el  -*- lexical-binding: nil; -*-
+
 ;; [1]
 ;; Join a section of code line by line
 ;; Note: This does not fold, but joins the lines

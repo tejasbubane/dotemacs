@@ -1,3 +1,5 @@
+;;; keyfreq-config.el  -*- lexical-binding: nil; -*-
+
 (use-package keyfreq
   :config
   (keyfreq-mode 1)

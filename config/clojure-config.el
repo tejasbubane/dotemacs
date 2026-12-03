@@ -1,3 +1,5 @@
+;;; clojure-config.el  -*- lexical-binding: nil; -*-
+
 (use-package paredit
   :commands paredit-mode
   :diminish paredit-mode)

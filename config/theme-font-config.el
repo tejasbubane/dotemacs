@@ -1,3 +1,5 @@
+;;; theme-font-config.el  -*- lexical-binding: nil; -*-
+
 (use-package monokai-theme
   :ensure t
   :config

@@ -1,3 +1,5 @@
+;;; dumb-jump-config.el  -*- lexical-binding: nil; -*-
+
 (use-package dumb-jump
   :bind (("M-g o" . dumb-jump-go-other-window)
          ("M-g j" . dumb-jump-go)

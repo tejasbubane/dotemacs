@@ -1,3 +1,5 @@
+;;; magit-config.el  -*- lexical-binding: nil; -*-
+
 (use-package magit
   :bind (("C-c m" . magit-status)
          ("C-c l" . magit-list-repositories))

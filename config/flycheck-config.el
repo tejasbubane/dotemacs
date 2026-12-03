@@ -1,3 +1,5 @@
+;;; flycheck-config.el  -*- lexical-binding: nil; -*-
+
 (use-package flycheck
   :diminish flycheck-mode
   :hook (prog-mode . flycheck-mode)

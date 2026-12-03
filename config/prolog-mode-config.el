@@ -1,3 +1,5 @@
+;;; prolog-mode-config.el  -*- lexical-binding: nil; -*-
+
 ;; Taken from https://bruda.ca/emacs/prolog_mode_for_emacs
 
 (require 'prolog)

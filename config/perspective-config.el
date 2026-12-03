@@ -1,3 +1,5 @@
+;;; perspective-config.el  -*- lexical-binding: nil; -*-
+
 (when (not (fboundp 'make-variable-frame-local))
   (defun make-variable-frame-local (variable) variable))
 

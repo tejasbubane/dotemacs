@@ -1,3 +1,5 @@
+;;; restclient-config.el  -*- lexical-binding: nil; -*-
+
 (use-package restclient
   :mode "\\.http\\'"
 

@@ -1,3 +1,5 @@
+;;; flyspell-config.el  -*- lexical-binding: nil; -*-
+
 ;; Cannot use use-package with pre-installed packages
 
 (setq ispell-program-name (executable-find "hunspell")

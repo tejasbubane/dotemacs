@@ -1,3 +1,5 @@
+;;; rspec-config.el  -*- lexical-binding: nil; -*-
+
 (use-package rspec-mode
   :defer t
   :config

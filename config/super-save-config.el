@@ -1,3 +1,5 @@
+;;; super-save-config.el  -*- lexical-binding: nil; -*-
+
 (use-package super-save
   :diminish super-save-mode
   :config

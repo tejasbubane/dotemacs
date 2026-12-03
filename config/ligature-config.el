@@ -1,3 +1,5 @@
+;;; ligature-config.el  -*- lexical-binding: nil; -*-
+
 (use-package ligature
   :config
   ;; Enable the "www" ligature in every possible major mode

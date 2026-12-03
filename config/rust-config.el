@@ -1,3 +1,5 @@
+;;; rust-config.el  -*- lexical-binding: nil; -*-
+
 (use-package rustic
   :mode ("\\.rs\\'" . rustic-mode)
   :config

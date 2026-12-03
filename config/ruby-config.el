@@ -1,3 +1,5 @@
+;;; ruby-config.el  -*- lexical-binding: nil; -*-
+
 (defun insert-irb ()
     (interactive)
     (insert "binding.irb"))

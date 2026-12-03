@@ -1,3 +1,5 @@
+;;; whitespace-config.el  -*- lexical-binding: nil; -*-
+
  ;; whitespace mode is built-in
 (require 'whitespace)
 (setq whitespace-line-column 80) ;; limit line length

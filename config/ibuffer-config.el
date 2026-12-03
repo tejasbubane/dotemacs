@@ -1,3 +1,5 @@
+;;; ibuffer-config.el  -*- lexical-binding: nil; -*-
+
 (require 'ibuffer)
 
 (global-set-key (kbd "C-x C-b") 'ibuffer)

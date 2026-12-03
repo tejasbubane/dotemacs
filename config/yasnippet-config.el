@@ -1,3 +1,5 @@
+;;; yasnippet-config.el  -*- lexical-binding: nil; -*-
+
 (use-package yasnippet
   :diminish yas-minor-mode
   :config

@@ -1,3 +1,5 @@
+;;; typescript-config.el  -*- lexical-binding: nil; -*-
+
 (use-package typescript-ts-mode
   :ensure nil
   :mode (("\\.ts\\'" . typescript-ts-mode)

@@ -1,3 +1,5 @@
+;;; coffeescript-config.el  -*- lexical-binding: nil; -*-
+
 (use-package coffee-mode
   :mode "\\.coffee\\'"
   :config

@@ -1,3 +1,5 @@
+;;; package-setup.el  -*- lexical-binding: nil; -*-
+
 (require 'package)
 
 ;; (if (and (fboundp 'native-comp-available-p)

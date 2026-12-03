@@ -1,3 +1,5 @@
+;;; yaml-config.el  -*- lexical-binding: nil; -*-
+
 (use-package yaml-mode
   :mode ("\\.yaml\\'" "\\.yml\\'")
   :config

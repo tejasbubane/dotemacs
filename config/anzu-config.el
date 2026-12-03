@@ -1,3 +1,5 @@
+;;; anzu-config.el  -*- lexical-binding: nil; -*-
+
 (use-package anzu
   :diminish
   :bind

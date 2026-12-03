@@ -1,3 +1,5 @@
+;;; elixir-config.el  -*- lexical-binding: nil; -*-
+
 (use-package elixir-mode
   :mode "\\.exs?\\'"
   :init

@@ -1,3 +1,5 @@
+;;; smartparens-config.el  -*- lexical-binding: nil; -*-
+
 (use-package smartparens
   :diminish smartparens-mode
   :hook ((js-mode . smartparens-mode)

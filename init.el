@@ -1,3 +1,5 @@
+;;; init.el  -*- lexical-binding: nil; -*-
+
 (let ((setup (concat user-emacs-directory (convert-standard-filename "setup/")))
       (configs (concat user-emacs-directory (convert-standard-filename "config/")))
       (utils (concat user-emacs-directory (convert-standard-filename "utils/"))))

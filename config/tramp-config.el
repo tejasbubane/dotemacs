@@ -1,3 +1,5 @@
+;;; tramp-config.el  -*- lexical-binding: nil; -*-
+
 ;; Make tramp mode fast
 
 (setq remote-file-name-inhibit-cache nil)

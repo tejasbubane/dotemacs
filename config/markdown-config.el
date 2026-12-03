@@ -1,3 +1,5 @@
+;;; markdown-config.el  -*- lexical-binding: nil; -*-
+
 (use-package markdown-mode
   :mode "\\.md\\'"
   :config

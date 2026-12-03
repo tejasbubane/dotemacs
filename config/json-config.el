@@ -1,3 +1,5 @@
+;;; json-config.el  -*- lexical-binding: nil; -*-
+
 (use-package json-mode
   :mode "\\.json\\'"
   :config

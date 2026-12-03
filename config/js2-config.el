@@ -1,3 +1,5 @@
+;;; js2-config.el  -*- lexical-binding: nil; -*-
+
 (use-package js2-mode
   :mode ("\\.js\\'")
 

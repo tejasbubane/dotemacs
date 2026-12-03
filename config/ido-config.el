@@ -1,3 +1,5 @@
+;;; ido-config.el  -*- lexical-binding: nil; -*-
+
 ;; Some stuff take from ohai-emacs: https://github.com/bodil/ohai-emacs/blob/master/modules/ohai-ido.el
 
 ;; Enable ido-mode

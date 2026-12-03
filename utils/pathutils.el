@@ -1,3 +1,5 @@
+;;; pathutils.el  -*- lexical-binding: nil; -*-
+
 (defun show-path-variable ()
   (interactive)
   ;; Create a new buffer to display results to user
