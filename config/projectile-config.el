@@ -7,9 +7,6 @@
     (projectile-rails-global-mode 1)
     (setq projectile-rails-add-keywords nil))
 
-  :diminish projectile-mode
-  :diminish projectile-rails-mode
-
   :config
   (projectile-mode 1)
   (define-key projectile-mode-map (kbd "C-c p") 'projectile-command-map)

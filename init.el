@@ -72,6 +72,3 @@
 ;; Utils + Vendor
 (require 'lineutils)
 (require 'pathutils)
-
-;; Specials :)
-(require 'my-packages)

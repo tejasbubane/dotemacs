@@ -72,10 +72,6 @@
 ;; Use subword mode - treats parts of camelCase words separate (camel, Case)
 ;; Useful for kill-word
 (global-subword-mode +1)
-(diminish 'subword-mode)
-
-(diminish 'isearch-mode)
-(diminish 'auto-revert-mode)
 
 ;; New features in Emacs 26.1
 (add-to-list 'default-frame-alist '(ns-transparent-titlebar . t))

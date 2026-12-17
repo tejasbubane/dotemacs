@@ -5,7 +5,6 @@
 
   :init
   (use-package prettier-js
-    :diminish "prettier"
     :commands prettier-js-mode)
   (use-package add-node-modules-path
     :commands add-node-modules-path)

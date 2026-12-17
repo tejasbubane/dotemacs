@@ -34,8 +34,6 @@
 ;; Install packages if not available
 ;; No need to give `require t` for each package
 (setq use-package-always-ensure t)
-;; use :diminish from use-package macro
-(use-package diminish)
 ;; use any :bind variant
 (require 'bind-key)
 

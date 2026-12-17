@@ -5,7 +5,6 @@
 
   :init
   (use-package rainbow-mode
-    :diminish
     :hook (css-mode html-mode js-mode js2-mode rjsx-mode haml-mode))
 
   :config

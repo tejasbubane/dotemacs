@@ -14,8 +14,4 @@
 (setq whitespace-global-modes '(not org-mode web-mode "Web" emacs-lisp-mode markdown-mode text-mode))
 (global-whitespace-mode)
 
-;; don't show in modeline - less clutter
-(diminish 'whitespace-mode)
-(diminish 'global-whitespace-mode)
-
 (provide 'whitespace-config)

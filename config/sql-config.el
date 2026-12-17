@@ -8,6 +8,4 @@
   (add-to-list 'sqlup-blacklist "name")
   :hook (sql-mode sql-interactive-mode))
 
-(diminish 'sql-mode "sql")
-
 (provide 'sql-config)
