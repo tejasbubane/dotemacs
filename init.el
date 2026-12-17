@@ -34,7 +34,6 @@
 (require 'haml-config)
 (require 'haskell-config)
 (require 'ibuffer-config)
-(require 'ido-config)
 (require 'js2-config)
 (require 'json-config)
 (require 'keyfreq-config)

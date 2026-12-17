@@ -16,10 +16,9 @@
            delete-selection-mode      ; Replace selected text.
            recentf-mode               ; Recently opened files.
            show-paren-mode            ; Highlight matching parentheses.
-	   global-auto-revert-mode
-	   iswitchb-mode
-	   icomplete-mode))
-  (funcall mode 1)
-  (toggle-frame-maximized))
+           global-auto-revert-mode))
+  (funcall mode 1))
+
+(toggle-frame-maximized)
 
 (provide 'window-setup)

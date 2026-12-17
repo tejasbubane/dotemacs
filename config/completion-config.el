@@ -1,6 +1,7 @@
 ;;; completion-config.el  -*- lexical-binding: nil; -*-
 
-;; All config related to autocomplete
+;; Minibuffer completion for commands, buffers and files.
+(fido-vertical-mode 1)
 
 (use-package corfu
   :init
