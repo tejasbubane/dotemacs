@@ -39,13 +39,13 @@ Open Emacs to install the configured packages.
 Run `M-x package-upgrade-all` to refresh the package lists and confirm upgrades.
 Emacs keeps previous versions on disk for rollback through `package-load-list`.
 
-## Treesitter modes
+## Tree-sitter modes
 
-[Emacs 29+ introduced tree-sitter](https://emacs-tree-sitter.github.io/) which is better at parsing programming languages.
-There is a neat package [treesit-auto.el](https://github.com/renzmann/treesit-auto/) which automates everything related to treesitter modes.
-It fetches language grammars, enables treesitter major modes for language whenever possible and falls back to normal modes when it cannot.
-
-When you open a language file for the first time, you will be prompted to install the language grammar. It will be compiled and stored in `.emacs.d/tree-sitter` and will be used for all future buffers.
+Emacs 31.1 selects Tree-sitter modes for the languages listed in
+[treesit-config.el](config/treesit-config.el). When a grammar is missing, Emacs
+offers to install it in the `tree-sitter/` directory under your config directory.
+Declining the prompt opens the file in its fallback mode. JSX and JavaScript
+files under `components/` use RJSX.
 
 ## Credits
 

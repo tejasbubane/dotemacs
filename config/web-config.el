@@ -5,7 +5,7 @@
 
   :init
   (use-package rainbow-mode
-    :hook (css-mode html-mode js-mode js2-mode rjsx-mode haml-mode))
+    :hook (css-mode html-mode js-mode js2-mode js-ts-mode rjsx-mode haml-mode))
 
   :config
   (defun my-web-mode-hook ()
