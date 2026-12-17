@@ -1,7 +1,7 @@
 ;;; editorconfig-config.el  -*- lexical-binding: nil; -*-
 
 (use-package editorconfig
-  :ensure t
+  :ensure nil
   :config
   (editorconfig-mode 1))
 

@@ -4,11 +4,8 @@
 
 ## Usage
 
-This config uses the awesome [use-package](https://github.com/jwiegley/use-package).
-It will take care of fetching and installing all the packages on first load and byte-compiling them.
-Hence starting emacs for the first time will take some time, but the later ones should be blazing fast.
-
-Being actively used and tested on the latest version of emacs.
+This config targets Emacs 31.1 or later. Its built-in `use-package` installs
+missing third-party packages on startup, so the first launch can take longer.
 
 Clone this repo in `~/.emacs.d`:
 
@@ -16,9 +13,7 @@ Clone this repo in `~/.emacs.d`:
 cd ~/ && git clone git@github.com:tejasbubane/dotemacs.git .emacs.d
 ```
 
-Now just open emacs and `use-package` will install all packages and byte-compile them.
-
-If there are any issues with fresh install please feel free to open an issue.
+Open Emacs to install the configured packages.
 
 ## Dependencies
 
@@ -41,26 +36,8 @@ If there are any issues with fresh install please feel free to open an issue.
 
 ## Update packages
 
-### Auto:
-
-Auto updates are configured. Once every `4 days` you will be prompted to perform upgrade of all installed packages. You can accept or skip them.
-
-### Manual:
-
-`use-package` uses emacs' inbuilt [package.el](http://wikemacs.org/wiki/Package.el).
-So upgrading is just telling `package.el` to upgrade all packages.
-
-* Open the list of package - `M-x package-list-packages`
-
-* Mark packages for upgrading - `U`
-
-* Install updates - `x` - confirm - `y (yes)`
-
-Git submodules (use-package itself and reason-mode) can be updated by running
-
-```sh
-git submodule update --remote
-```
+Run `M-x package-upgrade-all` to refresh the package lists and confirm upgrades.
+Emacs keeps previous versions on disk for rollback through `package-load-list`.
 
 ## Treesitter modes
 
