@@ -3,14 +3,13 @@
 (use-package prettier-js
   :commands prettier-js-mode)
 
-(use-package add-node-modules-path
-  :commands add-node-modules-path)
-
 (defun my-javascript-editing-setup ()
   (setq-local flycheck-disabled-checkers
               (append '(javascript-jshint jsxhint-checker json-jsonlint)
                       flycheck-disabled-checkers))
-  (add-node-modules-path)
+  (when-let* ((project (locate-dominating-file default-directory "node_modules/.bin"))
+              (bin (file-name-concat project "node_modules" ".bin")))
+    (setq-local exec-path (cons bin (remove bin exec-path))))
   (prettier-js-mode 1))
 
 (use-package js2-mode

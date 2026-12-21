@@ -53,7 +53,7 @@
 (require 'rust-config)
 (require 'scheme-config)
 (require 'sh-config)
-(require 'smartparens-config)
+(require 'smartparens-setup)
 (require 'sml-config)
 (require 'sql-config)
 (require 'super-save-config)
